@@ -1,2 +1,2 @@
 # card-mass-downloader-and-character-browser
-a jannyai and chub downloader
+js a tool i made for myself, but I tbh dont wanna work on it anymore so I'm uploading it to the void that is github
